@@ -33,5 +33,12 @@
         "description": "I²C device scanner to detect devices on the xBus",
         "file": "I2C-Scanner.uf2",
         "help_link": "https://maxiq.space/i2c-scanner-help"
+    },
+    {
+        "name": "ISS Software",
+        "version": "1.0",
+        "description": "MaxIQ Starter Application for ISS",
+        "file": "APPL_ISS.uf2",
+        "help_link": "https://themaxiq.com/pages/international-space-station-ride-share"
     }
 ]
